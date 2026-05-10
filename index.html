@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Joyel A — Portfolio</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">Joyel<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="ham" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mob-menu">
+    <button class="close-menu" id="mob-close" aria-label="Close menu">✕</button>
+    <a href="#skills" class="mob-link">Skills</a>
+    <a href="#projects" class="mob-link">Projects</a>
+    <a href="#education" class="mob-link">Education</a>
+    <a href="#achievements" class="mob-link">Achievements</a>
+    <a href="#contact" class="mob-link">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="fade-up">
+          <div class="hero-tag">Available for Internships</div>
+          <h1>Hi, I'm <em>Joyel A</em></h1>
+          <p class="hero-sub">Final-year B.Sc. Computer Science student passionate about software development and
+            full-stack web technologies. I build clean, thoughtful digital experiences.</p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">View Projects →</a>
+            <a href="#contact" class="btn btn-outline">Get In Touch</a>
+          </div>
+        </div>
+        <div class="hero-visual fade-up" style="transition-delay:.18s">
+          <div class="avatar-ring">
+            <div class="avatar-bg">
+              <div class="avatar-inner">
+                <div class="avatar-initials">JA</div>
+                <div class="avatar-role">Full-Stack Dev</div>
+              </div>
+            </div>
+            <div class="float-badge badge-1">🐍 Python &amp; Flask</div>
+            <div class="float-badge badge-2">🌐 Web Dev</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <p class="section-label fade-up">What I work with</p>
+      <h2 class="fade-up">Technical Skills</h2>
+      <div class="skills-grid">
+
+        <div class="skill-card fade-up">
+          <div class="skill-icon">💻</div>
+          <div class="skill-category">Programming Languages</div>
+          <div class="skill-tags">
+            <span class="tag">C</span><span class="tag">C++</span><span class="tag">Python</span><span
+              class="tag">Java</span>
+          </div>
+        </div>
+
+        <div class="skill-card fade-up" style="transition-delay:.07s">
+          <div class="skill-icon">🌐</div>
+          <div class="skill-category">Web Technologies</div>
+          <div class="skill-tags">
+            <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span
+              class="tag">Flask</span><span class="tag">Bootstrap</span>
+          </div>
+        </div>
+
+        <div class="skill-card fade-up" style="transition-delay:.14s">
+          <div class="skill-icon">🧠</div>
+          <div class="skill-category">CS Concepts</div>
+          <div class="skill-tags">
+            <span class="tag">Stack</span><span class="tag">Queue</span><span class="tag">Linked List</span><span
+              class="tag">DSA</span>
+          </div>
+        </div>
+
+        <div class="skill-card fade-up" style="transition-delay:.21s">
+          <div class="skill-icon">🛠️</div>
+          <div class="skill-category">Tools &amp; Platforms</div>
+          <div class="skill-tags">
+            <span class="tag">GitHub</span><span class="tag">VS Code</span><span class="tag">DBMS</span>
+          </div>
+        </div>
+
+        <div class="intern-card fade-up" style="transition-delay:.28s">
+          <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;">
+            <span style="font-size:1.4rem;">🚀</span>
+            <span class="ongoing-pill">On-going</span>
+          </div>
+          <div class="skill-category">Full-Stack Web Development</div>
+          <div style="font-size:0.74rem;color:var(--muted);margin-bottom:10px;">Internship</div>
+          <div class="skill-tags">
+            <span class="tag">Frontend</span><span class="tag">Backend</span><span class="tag">REST APIs</span><span
+              class="tag">Full-Stack</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <p class="section-label fade-up">What I've built</p>
+      <h2 class="fade-up">Projects</h2>
+      <div class="projects-grid">
+
+        <div class="project-card fade-up">
+          <div class="project-num">01 / PROJECT</div>
+          <div class="project-title">Student Feedback Mini Web App</div>
+          <p class="project-desc">A web application where students can submit feedback through an online form.
+            Implemented form handling, basic validation, and a confirmation page using Flask — practising server-side
+            logic and routing.</p>
+          <div class="project-stack">
+            <span class="stack-tag">Python</span><span class="stack-tag">Flask</span><span
+              class="stack-tag">HTML</span><span class="stack-tag">CSS</span>
+          </div>
+        </div>
+
+        <div class="project-card fade-up" style="transition-delay:.07s">
+          <div class="project-num">02 / PROJECT</div>
+          <div class="project-title">Personal Portfolio Website</div>
+          <p class="project-desc">A single-page portfolio site showcasing profile, skills, education, and projects.
+            Focused on a clean, responsive layout and modern visual design suitable for sharing with recruiters.</p>
+          <div class="project-stack">
+            <span class="stack-tag">HTML5</span><span class="stack-tag">CSS3</span><span class="stack-tag">Responsive
+              Design</span>
+          </div>
+        </div>
+
+        <div class="project-card fade-up" style="transition-delay:.14s">
+          <div class="project-num">03 / PROJECT</div>
+          <div class="project-title">Snake Game</div>
+          <p class="project-desc">A classic Snake game built entirely in the browser. Features real-time keyboard
+            controls, score tracking, increasing difficulty as the snake grows, and game-over detection — rendered on
+            HTML5 Canvas.</p>
+          <div class="project-stack">
+            <span class="stack-tag">HTML5</span><span class="stack-tag">CSS3</span><span
+              class="stack-tag">JavaScript</span><span class="stack-tag">Canvas API</span>
+          </div>
+        </div>
+
+        <div class="project-card fade-up" style="transition-delay:.21s">
+          <div class="project-num">04 / PROJECT</div>
+          <div class="project-title">Block Breaker Game</div>
+          <p class="project-desc">An interactive Breakout-style game built with vanilla JavaScript. Includes paddle
+            control, ball physics, multi-row bricks, collision detection, a lives system, and win/lose states — no
+            libraries used.</p>
+          <div class="project-stack">
+            <span class="stack-tag">HTML5</span><span class="stack-tag">CSS3</span><span
+              class="stack-tag">JavaScript</span><span class="stack-tag">Canvas API</span>
+          </div>
+        </div>
+
+        <div class="project-card fade-up" style="transition-delay:.28s">
+          <div class="project-num">05 / PROJECT</div>
+          <div class="project-title">Chopin Restaurant Front Page</div>
+          <p class="project-desc">A fully responsive restaurant landing page for "Chopin" — featuring a hero section,
+            menu highlights, about section, and contact details. Built with Bootstrap's grid for a seamless cross-device
+            experience.</p>
+          <div class="project-stack">
+            <span class="stack-tag">HTML5</span><span class="stack-tag">CSS3</span><span
+              class="stack-tag">Bootstrap</span><span class="stack-tag">Responsive</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="container">
+      <p class="section-label fade-up">Academic background</p>
+      <h2 class="fade-up">Education</h2>
+      <div class="edu-timeline">
+
+        <div class="edu-card fade-up">
+          <div class="edu-dot"></div>
+          <div class="edu-body">
+            <div class="edu-degree">B.Sc. Computer Science</div>
+            <div class="edu-school">National College, Trichy</div>
+            <div class="edu-meta">CGPA: 7.3 &nbsp;|&nbsp; Final Year (Ongoing)</div>
+          </div>
+        </div>
+
+        <div class="edu-card fade-up" style="transition-delay:.1s">
+          <div class="edu-dot" style="background:var(--accent2)"></div>
+          <div class="edu-body">
+            <div class="edu-degree">Higher Secondary Education</div>
+            <div class="edu-school">Montfort Matric Higher Secondary School</div>
+            <div class="edu-meta">Percentage: 69%</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section id="achievements">
+    <div class="container">
+      <p class="section-label fade-up">Extras</p>
+      <h2 class="fade-up">Certifications &amp; Workshops</h2>
+      <div class="achieve-grid">
+
+        <div class="achieve-card fade-up">
+          <div class="achieve-icon">🏅</div>
+          <div>
+            <div class="achieve-title">Professional Certification in Web Designing</div>
+            <div class="achieve-desc">SIS Institution — Completed a professional course covering web design principles
+              and modern practices.</div>
+          </div>
+        </div>
+
+        <div class="achieve-card fade-up" style="transition-delay:.08s">
+          <div class="achieve-icon">🤖</div>
+          <div>
+            <div class="achieve-title">AI Tools in Data Science Workshop</div>
+            <div class="achieve-desc">Explored how AI can predict trends and generate insights from data using modern AI
+              tooling.</div>
+          </div>
+        </div>
+
+        <div class="achieve-card fade-up" style="transition-delay:.16s">
+          <div class="achieve-icon">📚</div>
+          <div>
+            <div class="achieve-title">AI for Smart Learning Workshop</div>
+            <div class="achieve-desc">Explored how AI can make learning smarter and more effective in an educational
+              context.</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-box fade-up">
+        <p class="section-label" style="text-align:center">Let's connect</p>
+        <h2 style="margin-bottom:12px">Get In Touch</h2>
+        <p style="color:var(--muted);font-size:0.84rem;">I'm actively looking for internship and entry-level
+          opportunities.<br>Feel free to reach out!</p>
+        <div class="contact-links">
+          <a href="mailto:joyelraj05@gmail.com" class="contact-link">📧 joyelraj05@gmail.com</a>
+          <a href="tel:+919042491294" class="contact-link">📞 +91 90424 91294</a>
+          <a href="https://linkedin.com/in/joyel222" target="_blank" rel="noopener" class="contact-link">💼 LinkedIn</a>
+          <a href="https://github.com/joyela6" target="_blank" rel="noopener" class="contact-link">🐙 GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Designed &amp; built with ♥ — Joyel A &copy; 2025</p>
+  </footer>
+
+  <script src="page.js">
+
+  </script>
+</body>
+
+</html>
